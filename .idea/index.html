@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ua">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Slider — Prototype & Class versions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main style="padding:20px;max-width:1100px;margin:0 auto;">
+  <h1>Домашнє завдання 28.1 — Слайдер </h1>
+  <p>Тут одна папка з двома версіями. Використовуються динамічні контролі, індикатори, touch/drag та налаштування.</p>
+
+  <section>
+    <h2>Prototype-based Slider</h2>
+    <div class="slider-container" id="slider-proto">
+      <div class="slider-track">
+        <div class="slide">Proto Slide 1</div>
+        <div class="slide">Proto Slide 2</div>
+        <div class="slide">Proto Slide 3</div>
+        <div class="slide">Proto Slide 4</div>
+      </div>
+
+      <div class="slider-controls"></div>
+      <div class="slider-indicators"></div>
+      <button class="pause-btn">Пауза</button>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Class-based Slider</h2>
+    <div class="slider-container" id="slider-class">
+      <div class="slider-track">
+        <div class="slide">Class Slide A</div>
+        <div class="slide">Class Slide B</div>
+        <div class="slide">Class Slide C</div>
+      </div>
+      <div class="slider-controls"></div>
+      <div class="slider-indicators"></div>
+      <button class="pause-btn">Пауза</button>
+    </div>
+  </section>
+</main>
+
+
+<script src="slider-proto.js" defer></script>
+<script src="slider-class.js" defer></script>
+</body>
+</html>
